@@ -19,7 +19,7 @@ The robot can:
 
 1. Clone the repository
 
-git clone https://github.com/yourusername/warehouse-bot.git
+git clone https://github.com/PrivateError404/Warehouse-Bot-demo.git
 
 2. Open
 
