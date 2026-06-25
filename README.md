@@ -12,8 +12,22 @@ The robot can:
 - Follow predefined routes
 
 ## Features
-- Autonomous navigation
+- Autonomous predefined navigation
 - Object pickup and drop-off
+
+## Installation
+
+1. Clone the repository
+
+git clone https://github.com/yourusername/warehouse-bot.git
+
+2. Open
+
+Main_V4.ino in Arduino IDE.
+
+3. Select the Arduino Mega 2560 and the correct COM port.
+
+4. Click Upload.
 
 ## Hardware
 - Arduino Mega
