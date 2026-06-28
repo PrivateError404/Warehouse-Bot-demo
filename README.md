@@ -45,5 +45,8 @@ Main_V4.ino in Arduino IDE.
 - Multi-robot coordination
 - Dynamic path planning
 
+##3D models of the bot
+[3D models of the robot and all its components](https://www.printables.com/model/1764950-warehouse-bot)
+
 ## Author
 Advaith Nair
